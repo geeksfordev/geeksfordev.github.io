@@ -6,4 +6,4 @@ permalink: /:year/:month/:day/:title/
 future: true
 minima:
   social_links:
-    github: himanshu3095
+    github: geeksfordev
