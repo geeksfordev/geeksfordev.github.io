@@ -1,6 +1,9 @@
 title: API Notes
 description: Short, practical notes on API testing, mocking and developer tools
+url: "https://geeksfordev.github.io"
 theme: minima
+plugins:
+  - jekyll-sitemap
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
 future: true
