@@ -1,0 +1,8 @@
+title: API Notes
+description: Short, practical notes on API testing, mocking and developer tools
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+minima:
+  social_links:
+    github: himanshu3095
